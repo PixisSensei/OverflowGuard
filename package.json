@@ -1,0 +1,11 @@
+{
+  "name": "@pixissensei/overflowguard",
+  "version": "0.1.0",
+  "description": "Detect horizontal overflow inside cards and panels, even when the page fits.",
+  "license": "MIT",
+  "repository": "github:PixisSensei/OverflowGuard",
+  "main": "./overflowguard.js",
+  "files": ["overflowguard.js", "demo.html"],
+  "scripts": { "test": "node --test test.cjs" },
+  "devDependencies": { "playwright": "1.62.1" }
+}
